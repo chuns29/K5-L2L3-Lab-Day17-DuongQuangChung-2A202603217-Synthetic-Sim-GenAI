@@ -1,0 +1,202 @@
+[
+  {
+    "id": "g1_01",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: A child stepping out from behind the front edge of a parked bus on a Vietnamese residential street. Safe stationary traffic, no collision. Variation: Morning, child half occluded by the bus, 12m away, houses and trees.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g1_01.png",
+    "sha256": "0eee3307fb8c6c3908487dca8a0f959925007fb87189c23d4d958fff431a5986"
+  },
+  {
+    "id": "g1_02",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: A child stepping out from behind the front edge of a parked bus on a Vietnamese residential street. Safe stationary traffic, no collision. Variation: Overcast afternoon, child just emerging at bus nose, narrow residential lane.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g1_02.png",
+    "sha256": "3d51c0043de5ebed2735c5b51b2774e032667a2a28e11c279569573c1aa62e71"
+  },
+  {
+    "id": "g1_03",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: A child stepping out from behind the front edge of a parked bus on a Vietnamese residential street. Safe stationary traffic, no collision. Variation: Late afternoon, child fully visible one step beyond bus, parked car on opposite side.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g1_03.png",
+    "sha256": "872e47139357bef850dd6777b7153cb77c9087e0a6f1575e7f944d55049b49eb"
+  },
+  {
+    "id": "g1_04",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: A child stepping out from behind the front edge of a parked bus on a Vietnamese residential street. Safe stationary traffic, no collision. Variation: Bright daytime, child mostly occluded with head and shoulder visible beside bus, school street.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g1_04.png",
+    "sha256": "40a1b4c49366b95c372fc6739dbc4b4dbebb50ffd4fa7854874dfe20597734e0"
+  },
+  {
+    "id": "g1_05",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: A child stepping out from behind the front edge of a parked bus on a Vietnamese residential street. Safe stationary traffic, no collision. Variation: Dusk, child emerging next to bus, adult nearby on sidewalk, shopfronts.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g1_05.png",
+    "sha256": "e69451ca917eccd60dbac0078ceee2088c8953ac64f43139152cba8a471e9286"
+  },
+  {
+    "id": "g2_01",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Hanoi street at night in heavy rain, pedestrian crossing ahead, wet asphalt reflections and visible rain streaks. Variation: One adult in light raincoat, sedan on left, streetlights.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g2_01.png",
+    "sha256": "c29c873ecedae2e5ffe3ac74aadf57f3f3f966633b49d7d5ed92fd63795ffed1"
+  },
+  {
+    "id": "g2_02",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Hanoi street at night in heavy rain, pedestrian crossing ahead, wet asphalt reflections and visible rain streaks. Variation: Two adults crossing at zebra crossing, bus parked to right.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g2_02.png",
+    "sha256": "eea16e0dd3fbeee1102b643c249bb5e7c4a94bef079afdf4c1b139750f8bbf60"
+  },
+  {
+    "id": "g2_03",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Hanoi street at night in heavy rain, pedestrian crossing ahead, wet asphalt reflections and visible rain streaks. Variation: Person with umbrella half occluded by parked van, headlights reflected.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g2_03.png",
+    "sha256": "74b11189eda19afdd04026ca8415bb953284751f7e44619a00690cf71c4ba34e"
+  },
+  {
+    "id": "g2_04",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Hanoi street at night in heavy rain, pedestrian crossing ahead, wet asphalt reflections and visible rain streaks. Variation: Adult crossing near bus nose, deep blue night and intense rainfall.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g2_04.png",
+    "sha256": "254141f7a5efbc91b1ad80ba464fbbe898cbb21b65405693cee37e4e7faa7648"
+  },
+  {
+    "id": "g2_05",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Hanoi street at night in heavy rain, pedestrian crossing ahead, wet asphalt reflections and visible rain streaks. Variation: Pedestrian in bright jacket crossing right to left, cars ahead, warm street lamps.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g2_05.png",
+    "sha256": "c2edf102d7b6cf7e81f6d45eaec6d8911a13cc3c71c6e9e7404013da05711dec"
+  },
+  {
+    "id": "g3_01",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Narrow Vietnamese alley in daytime with parked cars and pedestrians walking. Variation: Sunny morning, two adults by parked white sedan, tube houses.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g3_01.png",
+    "sha256": "3cf21e81732adefc5f413ff5029ce70fbfc12a39e73474d75d34e5c2ed0dd3b3"
+  },
+  {
+    "id": "g3_02",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Narrow Vietnamese alley in daytime with parked cars and pedestrians walking. Variation: Overcast noon, three pedestrians, parked van partly hiding one adult.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g3_02.png",
+    "sha256": "b695f33e6134cd18ba6c030a222785a04489a61f173384be67467a9a9f0d6e50"
+  },
+  {
+    "id": "g3_03",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Narrow Vietnamese alley in daytime with parked cars and pedestrians walking. Variation: Afternoon shade, an adult and child on sidewalk, parked hatchbacks.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g3_03.png",
+    "sha256": "b61afee3294fd86b73794581a6b86902ccc03993c0d1b300763c680203590f07"
+  },
+  {
+    "id": "g3_04",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Narrow Vietnamese alley in daytime with parked cars and pedestrians walking. Variation: Morning market alley, two shoppers with bags walking past parked car.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g3_04.png",
+    "sha256": "44166f0d0ef84b15719e42e5d85a2289f909698462ff1ac4ceb3a3ca9f067928"
+  },
+  {
+    "id": "g3_05",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Narrow Vietnamese alley in daytime with parked cars and pedestrians walking. Variation: Late afternoon alley corner, two people partly occluded by parked van.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g3_05.png",
+    "sha256": "f02530ec7b93ff44e76fcfd538e8b638b0f153fc1dbd824ac3641e59f8d517a5"
+  },
+  {
+    "id": "g4_01",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Vietnamese road with reduced visibility in fog OR backlighting, bus and cars ahead and a person on roadside. Variation: Dense morning fog on suburban road, bus at 20m, roadside adult in dark jacket.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g4_01.png",
+    "sha256": "d0b92d71ff045a0a55f144500ed2e92e29c2432e22b23d95c08be7a1650cda89"
+  },
+  {
+    "id": "g4_02",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Vietnamese road with reduced visibility in fog OR backlighting, bus and cars ahead and a person on roadside. Variation: Moderate mist, parked bus partly hiding pedestrian, silver sedan ahead.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g4_02.png",
+    "sha256": "13527f2c762df4a1aa5bf8225c1927b26a1f3472ab386906df885d5c1dde9273"
+  },
+  {
+    "id": "g4_03",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Vietnamese road with reduced visibility in fog OR backlighting, bus and cars ahead and a person on roadside. Variation: Thick fog on rural town road, person in bright coat beside road, bus and car.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g4_03.png",
+    "sha256": "5b608bf1a1b0a3d65c9a5f4825cec887cdbdd7d8a8ad613470be46604ea89bea"
+  },
+  {
+    "id": "g4_04",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Vietnamese road with reduced visibility in fog OR backlighting, bus and cars ahead and a person on roadside. Variation: Strong low sunset backlight and haze, silhouettes of bus, sedan and roadside adult still recognizable.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g4_04.png",
+    "sha256": "0e1d1097d7142f641fd571a9b331e6be187445e6cd047c8a2aa9854aef5d24dd"
+  },
+  {
+    "id": "g4_05",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Vietnamese road with reduced visibility in fog OR backlighting, bus and cars ahead and a person on roadside. Variation: Early morning fog in mountain town, two roadside pedestrians, bus and parked car.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g4_05.png",
+    "sha256": "7e880a0976f0851d1d057c3ee52582673e296fe3a79a2c8646501b593e843196"
+  },
+  {
+    "id": "g5_01",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Crowded Vietnamese city street at rush hour, bus, cars and pedestrians, realistic dense traffic. Variation: Late afternoon Hanoi, several sedans and one bus, three pedestrians at crossing.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g5_01.png",
+    "sha256": "e6c3c40fa5fc28830e138e394b1914c297bd279c451249f487c767f3f15b70c8"
+  },
+  {
+    "id": "g5_02",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Crowded Vietnamese city street at rush hour, bus, cars and pedestrians, realistic dense traffic. Variation: Dusk Ho Chi Minh City, slow bus beside cars, two people partly occluded near curb.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g5_02.png",
+    "sha256": "4a824d1fb74ce11aa6cc660abe2ccdddc241e119a74b120c948493116a8e232a"
+  },
+  {
+    "id": "g5_03",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Crowded Vietnamese city street at rush hour, bus, cars and pedestrians, realistic dense traffic. Variation: Overcast rush hour, crowded intersection, bus, taxis and four pedestrians.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g5_03.png",
+    "sha256": "550a9791191cbccd408b5b4ee1c61c62fe4a65fc62a7c1bf1dcac79d3752a1de"
+  },
+  {
+    "id": "g5_04",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Crowded Vietnamese city street at rush hour, bus, cars and pedestrians, realistic dense traffic. Variation: Golden hour urban street, two buses and cars queue, three pedestrians near crossing.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g5_04.png",
+    "sha256": "e3ae3004b1b76ba9a6306d56855c6445f13ec4b7d13fa4a04cb0793a53e8efa8"
+  },
+  {
+    "id": "g5_05",
+    "prompt": "Use case: photorealistic-natural. Asset: synthetic road object detection dataset. Generate ONE standalone landscape 16:9 realistic dashcam photo, camera height 1.6m from a stopped car on a Vietnamese street. Natural perspective, plausible anatomy, grounded vehicles, identifiable visible pedestrians. No collage, no annotation boxes, no watermark, no timestamp. Scene: Crowded Vietnamese city street at rush hour, bus, cars and pedestrians, realistic dense traffic. Variation: Early evening streetlights, bus and tightly spaced cars, pedestrians crossing in visible gaps.",
+    "width": 1672,
+    "height": 941,
+    "file": "ai_images/g5_05.png",
+    "sha256": "7d7f2529142e30d5966f6810ebafcb114d580b1513ddb72e785941ad976f076f"
+  }
+]
